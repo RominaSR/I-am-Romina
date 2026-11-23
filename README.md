@@ -6,7 +6,7 @@ This is my personal portfolio where I showcase some works in software developmen
 👉 [https://rominasr.github.io/I-am-Romina/](https://rominasr.github.io/I-am-Romina/)
 
 📌 **About me:**  
-I am passionate about the intersection of **arts, science, and technology**, working in **software development, multimedia, and musical composition**.  
+I am passionate about the intersection of **arts, science, and technology**, working in **cybersecurity, software development, multimedia, and composition**.  
 
 🔗 **Connect with me:**  
 - [GitHub](https://github.com/RominaSR)  
