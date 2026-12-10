@@ -1,89 +1,215 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Romina Soledad Romay</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            text-align: center;
-            margin: 50px;
-            background-color: #f0f0f0;
-        }
-        .container {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
-            max-width: 600px;
-            margin: auto;
-        }
-        img {
-            border-radius: 50%;
-            width: 160px;
-            height: 160px;
-            margin-bottom: 15px;
-            border: 4px solid #007BFF;
-        }
-        h1 {
-            font-size: 28px;
-            color: #333;
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-        p {
-            font-size: 16px;
-            color: #555;
-            margin: 10px 0;
-            text-align: justify;
-            line-height: 1.6;
-        }
-        .links {
-            margin-top: 20px;
-        }
-        a {
-            display: inline-block;
-            margin: 10px;
-            padding: 10px 18px;
-            font-size: 16px;
-            text-decoration: none;
-            color: white;
-            background-color: #007BFF;
-            border-radius: 8px;
-            transition: 0.3s;
-            font-weight: 500;
-        }
-        a:hover {
-            background-color: #0056b3;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romina Soledad Romay · Cybersecurity</title>
+<meta name="description" content="Romina Soledad Romay: cybersecurity Master's student in Paris (security audit, Active Directory hardening, cloud security). Hands-on labs, write-ups and projects.">
+<meta property="og:title" content="Romina Soledad Romay · Cybersecurity">
+<meta property="og:description" content="Security audit, Active Directory hardening and cloud security. Hands-on labs and write-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, professional: an audit report, not a hacker poster
+   IDEA: a security report cover: finding-first, one yellow highlight, evidence below
+   PICTURE: portrait + an "exploit → harden → verify" evidence card
+   COLOUR and TYPE: white / ink #101418, one slab of warm yellow #ffd84a, slate; night #101418; Manrope
+   LAYOUT: hero (photo + statement), featured projects grid, skills, beyond security, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#4b5563,#a3acb9);--line:light-dark(#e3e7ec,#262d36);--card:light-dark(#f6f7f9,#161b22);--y:#ffd84a;--yink:#101418;--link:light-dark(#0b57d0,#8ab4f8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(36px,6vw,88px) max(5vw,20px)}.in{max-width:1120px;margin:0 auto}
+h2{font-size:clamp(26px,3.2vw,34px);line-height:1.15;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+.lead{color:var(--mute);margin:0 0 32px;max-width:62ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 
-    <div class="container">
-        <img src="https://github.com/RominaSR/I-am-Romina/blob/master/Avatar_5.jpg?raw=true" alt="Romina Soledad Romay">
-        <h1>Romina Soledad Romay</h1>
-        <p><strong>🎼 Composer, Conductor & Software engineer 👩‍💻 </strong></p>
-        
-        <p>
-            My name is <strong>Romina</strong>, and I am passionate about the intersection of arts, science, and technology. 
-            I work in software development, musical composition, and multimedia creation, with expertise in data processing.  
-            My interests also extend to ecology, nature, and sustainable development, exploring how technology and creativity can contribute to a better future.
-        </p>
+<style>
+nav.top{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:18px max(5vw,20px);border-bottom:1px solid var(--line)}
+nav.top .me{font-weight:800;margin-right:auto;text-decoration:none}
+nav.top a.l{text-decoration:none;color:var(--mute);font-weight:500;padding:10px 2px}
+nav.top a.l:hover{color:var(--ink)}
+@media(max-width:600px){nav.top a.l{display:none}}
+</style>
+<nav class="top" aria-label="Main">
+  <a class="me" href="#top">Romina Soledad Romay</a>
+  <a class="l" href="#projects">Projects</a>
+  <a class="l" href="#skills">Skills</a>
+  <a class="l" href="#beyond">Beyond security</a>
+  <a class="l" href="#contact">Contact</a>
+</nav>
 
-        <p>
-            Feel free to explore my <strong>GitHub projects</strong>, connect with me on <strong>LinkedIn</strong>, or reach out via <strong>email</strong>!
-        </p>
-
-        <div class="links">
-            <a href="https://github.com/RominaSR" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/romina-romay-78497142/" target="_blank">LinkedIn</a>
-            <a href="mailto:rominaromay@hotmail.com" target="_blank">Contact</a>
-        </div>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kicker{display:inline-block;background:var(--y);color:var(--yink);font-weight:700;padding:4px 12px;border-radius:6px;font-size:15px;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.2vw,56px);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:0 0 14px;max-width:56ch}
+.hero .sub{color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
+.btn.p{background:var(--ink);color:var(--bg)}.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.pic{position:relative}
+.photo{width:min(260px,70%);aspect-ratio:1;border-radius:50%;object-fit:cover;display:block;margin:0 auto -36px;position:relative;z-index:1;border:6px solid var(--bg);background:var(--card)}
+.photo.fallback{display:grid;place-items:center;font-size:64px;font-weight:800;color:var(--yink);background:var(--y)}
+.proof{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:52px 22px 20px}
+.proof .t{font-size:13px;color:var(--mute);margin-bottom:10px}
+.step{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.step:first-of-type{border-top:0}
+.dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px}
+.d1{background:#ffd9d6;color:#7a1d14}.d2{background:var(--y);color:var(--yink)}.d3{background:#cdeed6;color:#14532d}
+.step b{display:block}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.pic{max-width:440px}.photo{width:min(180px,55%)}}
+</style>
+<header class="band" id="top">
+  <div class="in hero">
+    <div>
+      <span class="kicker">Cybersecurity · Paris</span>
+      <h1>I break systems in a lab, fix them, and explain how.</h1>
+      <p>Cybersecurity Master's student at ESD Cybersecurity Academy, focused on <strong>security audit</strong>, <strong>Active Directory hardening</strong> and <strong>cloud security</strong>.</p>
+      <p class="sub">I came to security from research and teaching: a PhD, a postdoc building AI-driven immersive experiences, years in front of students. That shows in how I work: methodical, evidence-based, and clear for people who aren't specialists.</p>
+      <div class="btns">
+        <a class="btn p" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/RominaSR">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/romina-romay-78497142/">LinkedIn</a>
+      </div>
     </div>
+    <div class="pic">
+      <img class="photo" src="profile.jpg" alt="Portrait of Romina Soledad Romay" onerror="this.outerHTML='<div class=&quot;photo fallback&quot; aria-hidden=&quot;true&quot;>R</div>'">
+      <div class="proof">
+        <div class="t">How every lab I publish is built</div>
+        <div class="step"><span class="dot d1">1</span><span><b>Exploit</b>Reproduce the attack in an isolated lab and capture proof.</span></div>
+        <div class="step"><span class="dot d2">2</span><span><b>Harden</b>Apply the fix: GPO, configuration, logging.</span></div>
+        <div class="step"><span class="dot d3">3</span><span><b>Verify</b>Replay the attack and prove it no longer works.</span></div>
+      </div>
+    </div>
+  </div>
+</header>
 
+<style>
+#projects{background:var(--card);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.proj{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;transition:transform .15s,border-color .15s}
+.proj:hover{transform:translateY(-3px);border-color:var(--ink)}
+.proj.feat{grid-column:1/-1;border:2px solid var(--ink)}
+.proj .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:2px 10px;border-radius:6px;background:var(--y);color:var(--yink);margin-bottom:12px}
+.proj .tag.n{background:var(--card);color:var(--mute);border:1px solid var(--line)}
+.proj h3{margin:0 0 8px;font-size:21px;line-height:1.25}
+.proj p{margin:0 0 14px;color:var(--mute);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.chips span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.more{margin-top:22px}.more a{font-weight:700;color:var(--link)}
+</style>
+<section class="band" id="projects">
+  <div class="in">
+    <h2>Featured projects</h2>
+    <p class="lead">Each project is documented so that anyone can reproduce it step by step.</p>
+    <div class="grid" id="grid"></div>
+    <p class="more"><a href="https://github.com/RominaSR?tab=repositories">All repositories on GitHub →</a></p>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.sk h3{font-size:16px;margin:0 0 12px;padding-bottom:8px;border-bottom:3px solid var(--y);display:inline-block}
+.sk ul{list-style:none;margin:0;padding:0}
+.sk li{padding:6px 0;border-bottom:1px solid var(--line);font-size:16px}
+.sk li small{color:var(--mute)}
+</style>
+<section class="band" id="skills">
+  <div class="in">
+    <h2>Skills</h2>
+    <p class="lead">What I have practised hands-on in labs and coursework.</p>
+    <div class="skills" id="skills-list"></div>
+  </div>
+</section>
+
+<style>
+#beyond{background:var(--ink);color:var(--bg)}
+#beyond .lead{color:light-dark(#c9ced6,#4b5563)}
+.bey{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.bey p{margin:0 0 14px;max-width:58ch}
+.facts{display:grid;gap:12px}
+.fact{border-left:4px solid var(--y);padding:4px 0 4px 16px}
+.fact b{display:block}
+@media(max-width:760px){.bey{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="beyond">
+  <div class="in bey">
+    <div>
+      <h2>Beyond security</h2>
+      <p class="lead">I am also a composer, conductor and pianist.</p>
+      <p>Music taught me what security work demands: rigour, rehearsal until it is right, and listening to how every part of a system plays together. I hold a PhD in musicology, and my research has always sat between art, science and technology.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>PhD in Musicology</b>Université Côte d'Azur, 2023, including computer music research</div>
+      <div class="fact"><b>Postdoctoral research, Montréal</b>Immersive experiences combining art, health and artificial intelligence</div>
+      <div class="fact"><b>International</b>Studied, worked and performed in Argentina, France, Germany, Canada, Sweden and Estonia</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.contact p{margin:0;color:var(--mute);max-width:52ch}
+footer{padding:22px max(5vw,20px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+<section class="band" id="contact">
+  <div class="in contact">
+    <div>
+      <h2>Let's talk</h2>
+      <p>Open to roles in security audit, GRC and cloud security, in Paris or remote.</p>
+    </div>
+    <div class="btns" style="margin:0">
+      <a class="btn p" href="https://www.linkedin.com/in/romina-romay-78497142/">LinkedIn</a>
+      <a class="btn" href="mailto:rominaromay@hotmail.com">Email</a>
+      <a class="btn" href="https://github.com/RominaSR">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer><div class="in">© Romina Soledad Romay · Built by hand, hosted on GitHub Pages</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// EDIT: projects shown on the page. Check each description and adjust it to your repository.
+const projects=[
+  {name:'Active Directory Attack & Hardening Lab',repo:'ad-hardening-lab',feat:true,tag:'Latest',
+   desc:'Five real-world Active Directory attacks (NTLM relay, LSASS dumping, WMI lateral movement, RDP session hijacking with BloodHound, Pass-the-Hash), each exploited, hardened via GPO and re-tested, with every command explained.',
+   chips:['Active Directory','GPO hardening','Sysmon','BloodHound','MITRE ATT&CK']},
+  {name:'Pentesting labs',repo:'pentesting-labs',tag:'Offensive',
+   desc:'Hands-on infrastructure penetration testing labs, methodologies, security assessments and technical reports.',
+   chips:['Pentest','Methodology','Reporting']},
+  {name:'Network vulnerability scanner',repo:'network-vulnerability-scanner',tag:'Python',
+   desc:'A network vulnerability scanner written in Python.',
+   chips:['Python','Networking']},
+  {name:'Nessus vulnerability report',repo:'nessus-vulnerability-report',tag:'Audit',
+   desc:'A vulnerability assessment report based on Nessus scan results.',
+   chips:['Nessus','Vulnerability management','Reporting']}
+];
+document.getElementById('grid').innerHTML=projects.map(p=>`
+  <a class="proj${p.feat?' feat':''}" href="https://github.com/RominaSR/${encodeURIComponent(p.repo)}">
+    <span class="tag${p.feat?'':' n'}">${esc(p.tag)}</span>
+    <h3>${esc(p.name)}</h3>
+    <p>${esc(p.desc)}</p>
+    <div class="chips">${p.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+  </a>`).join('');
+
+// EDIT: skills. "coursework" marks what you studied rather than used in a job.
+const skills=[
+  {h:'Offensive security',items:['Active Directory attacks (relay, Pass-the-Hash, Kerberoasting)','Responder, Impacket, CrackMapExec','BloodHound & Neo4j / Cypher','Metasploit, Mimikatz, nmap']},
+  {h:'Defensive security',items:['Windows & AD hardening (GPO)','Logging: Windows events, Sysmon','SMB / NTLM / LSASS protections','MITRE ATT&CK mapping']},
+  {h:'Governance & risk',items:['ISO 27001 / ISO 27005 <small>coursework</small>','EBIOS RM <small>coursework</small>','GDPR / RGPD <small>coursework</small>','Audit reporting & remediation plans']},
+  {h:'Tools & languages',items:['Python, Bash, PowerShell','Java','Linux (Kali), Windows Server','VirtualBox, Git & GitHub']}
+];
+document.getElementById('skills-list').innerHTML=skills.map(s=>`
+  <div class="sk"><h3>${esc(s.h)}</h3><ul>${s.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
 </body>
 </html>

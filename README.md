@@ -1,14 +1,10 @@
-# 🌍 Welcome to my Portfolio  
+# Romina Soledad Romay · Personal website
 
-This is my personal portfolio where I showcase some works in software development and computer music. 
+Source of my personal website: **https://rominasr.github.io/I-am-Romina/**
 
-🚀 **Visit my website:**  
-👉 [https://rominasr.github.io/I-am-Romina/](https://rominasr.github.io/I-am-Romina/)
+Cybersecurity Master's student in Paris (ESD Cybersecurity Academy), focused on security audit, Active Directory hardening and cloud security. Also a composer, conductor and pianist, with a PhD in musicology.
 
-📌 **About me:**  
-I am passionate about the intersection of **arts, science, and technology**, working in **cybersecurity, software development, multimedia, and composition**.  
+- Featured project: [Active Directory Attack & Hardening Lab](https://github.com/RominaSR/ad-hardening-lab)
+- [GitHub](https://github.com/RominaSR) · [LinkedIn](https://www.linkedin.com/in/romina-romay-78497142/)
 
-🔗 **Connect with me:**  
-- [GitHub](https://github.com/RominaSR)  
-- [LinkedIn](https://www.linkedin.com/in/romina-romay-78497142/)  
-- 📧 [Email](mailto:rominaromay@hotmail.com)
+The site is a single static `index.html` (plain HTML/CSS/JS, no build step) served by GitHub Pages. Projects and skills are listed in two small arrays at the end of the file, easy to edit.
